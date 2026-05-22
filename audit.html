@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Audit Complete</title>
+ <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="header-pro">
+  <div class="header-left">
+    <img src="OPS Logo.png" class="logo">
+  </div>
+
+  <div class="header-center">
+    <div class="title-main">Ministry of Transportation</div>
+    <div class="title-sub">Client Service Investigation Unit (CSIU)</div>
+  </div>
+
+<div class="header-right">Audit Results</div>
+</div>
+
+<div class="success-carousel">
+  <div class="success-slide active">
+    Audit Complete: Breach Successfully Identified
+  </div>
+
+  <div class="success-slide">
+    🎉 You successfully passed the audit
+  </div>
+
+  <div class="success-slide">
+    🔐 All security vulnerabilities have been identified
+  </div>
+
+  <div class="success-slide">
+    ✔ System integrity has been restored
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="section">
+    <h2>Outcome</h2>
+    <p>
+      Your team successfully investigated the security breach and identified the sequence of failures that allowed unauthorized access to the LCS system.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>What Actually Happened</h2>
+
+    <div class="story-highlight">
+      <p>
+        The culprit,  <b>Ashley Turner</b>, attempted to <b>remove $3000 denials</b> off of her record by exploiting system weaknesses. 
+        
+      </p>
+
+      <p>
+        They began by sending a <b>phishing email</b>, which an employee unknowingly interacted with thus giving the attacker access to internal information.
+      </p>
+
+      <p>
+        Using this information, the attacker determined the employee’s <b>schedule and office location</b>.
+      </p>
+
+      <p>They then:</p>
+
+      <ul>
+        <li>Entered the building by following someone inside</li>
+        <li>Stole an unattended access card</li>
+        <li>Used an unlocked laptop</li>
+      </ul>
+
+      <p>
+        With access to the system, they searched their own records in the <b>LCS system</b> and removed the denial entries.
+      </p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>⚠ Lessons Learned</h2>
+
+    <ul>
+      <li>Be cautious of suspicious or urgent emails... phishing is a common entry point</li>
+      <li>Always monitor who enters the building behind you</li>
+      <li>Never leave access cards unattended</li>
+      <li>Always lock your computer when away</li>
+      <li>Only access records you are authorized to view</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Key Takeaway</h2>
+    <p>
+      This breach was not caused by a single failure, it was the result of <b>multiple small security mistakes</b>.
+      Even minor oversights can combine to create a serious vulnerability.
+    </p>
+
+    <p>
+      Staying alert and following proper security procedures protects both the system and the people who rely on it.
+    </p>
+  </div>
+<script src="script.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<script>
+window.addEventListener("load", function() {
+  confetti({
+    particleCount: 150,
+    spread: 90,
+    origin: { y: 0.6 }
+  });
+
+  setTimeout(() => {
+    confetti({
+      particleCount: 100,
+      spread: 120,
+      origin: { y: 0.5 }
+    });
+  }, 300);
+});
+</script>
+</body>
+</html>
+</body>
+</html>

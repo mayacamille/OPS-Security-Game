@@ -1,0 +1,736 @@
+/* ===== GLOBAL ===== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #eef5f1;
+  text-align: center;
+}
+
+/* ===== HEADER ===== */
+
+.header, .phase-header {
+  background: #002d26;
+  color: white;
+
+  padding: 14px 20px;
+
+  font-size: 20px;
+  font-weight: 600;
+
+  border-bottom: 4px solid #1f6b4f;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* ===== BUTTONS (SHARP STYLE) ===== */
+
+button, .phaseBtn {
+  display: inline-block;
+
+  min-width: 180px;
+  padding: 14px 18px;
+  margin: 10px;
+
+  background: linear-gradient(180deg, #1f6b4f, #124734);
+  color: white;
+
+  border: 1px solid #0d3a2a;
+  border-radius: 4px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+
+
+button:active, .phaseBtn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+
+button:hover, .phaseBtn:hover {
+  background: linear-gradient(180deg, #124734, #0d3a2a);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 10px rgba(0,0,0,0.25);
+}
+
+
+/* locked buttons */
+.locked {
+  background: #777;
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ===== CONTAINERS ===== */
+.container, .phase-container {
+  width: 70%;
+  margin: 30px auto;
+}
+
+/* content boxes */
+.story, .step-box, .section {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+
+  border: 1px solid #ddd;
+  border-radius: 2px;
+
+  text-align: left;
+}
+
+/* ===== PROFESSIONAL HEADER ===== */
+.header-pro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #002d26; /* darker, more professional */
+  color: white;
+
+  padding: 12px 25px;
+  border-bottom: 4px solid #1f6b4f;
+}
+
+/* LEFT (LOGO) */
+.header-left .logo {
+  height: 65px;
+}
+
+/* CENTER TEXT */
+.header-center {
+  text-align: center;
+  flex-grow: 1;
+}
+
+.title-main {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.title-sub {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+/* RIGHT TEXT */
+.header-right {
+  font-size: 14px;
+  font-weight: bold;
+  opacity: 0.85;
+}
+
+/* ===== ALERT CAROUSEL (PROFESSIONAL) ===== */
+.alert-carousel {
+  width: 100%;
+  height: 55px;
+
+  background: linear-gradient(90deg, #8b0000, #cc0000); /* richer red */
+  color: white;
+
+  overflow: hidden;
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  border-bottom: 3px solid #660000;
+  box-shadow: inset 0 -2px 5px rgba(0,0,0,0.3);
+}
+
+/* subtle top stripe (professional touch) */
+.alert-carousel::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 4px;
+  width: 100%;
+  background: rgba(255,255,255,0.2);
+}
+
+/* sliding messages */
+.alert-slide {
+  position: absolute;
+
+  top: 50%;
+  transform: translateY(-50%); /* ✅ vertical center */
+
+  left: 100%;
+  opacity: 0; /* ✅ important for animation */
+
+  white-space: nowrap;
+
+  font-weight: 600;
+  font-size: 20px;
+  letter-spacing: 0.5px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ✅ THIS WAS MISSING */
+.alert-slide.active {
+  opacity: 1;
+  animation: slideAcross 8s linear forwards;
+}
+
+/* smoother animation */
+@keyframes slideAcross {
+  0% {
+    left: 100%;
+    transform: translateX(0);
+    opacity: 1;
+  }
+
+  100% {
+    left: -100%;
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.alert-slide.active::before {
+  content: "●";
+  color: #ff4d4d;
+  margin-right: 10px;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0.3; }
+}
+
+
+.code-note {
+  font-size: 13px;     /* smaller text */
+  color: #292828;
+  margin: 4px 0;       /* small spacing top & bottom */
+}
+
+.step-box input {
+  margin: 4px 0;       /* reduce gap around input */
+}
+
+.step-box button {
+  margin-top: 6px;     /* small space above button */
+}
+
+/* ===== EMAIL APP (PROFESSIONAL) ===== */
+
+.email-app {
+  display: flex;
+  width: 85%;
+  margin: 25px auto;
+
+  height: 550px;
+
+  background: #ffffff;
+  border-radius: 10px;
+
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  overflow: hidden;
+}
+
+/* ===== LEFT PANEL (INBOX) ===== */
+.inbox-panel {
+  width: 35%;
+  background: #f7faf9;
+
+  display: flex;
+  flex-direction: column;
+
+  border-right: 1px solid #ddd;
+}
+
+.inbox-list {
+  overflow-y: auto;
+  flex-grow: 1;
+}
+
+/* inbox header */
+.inbox-header {
+  background: #124734;
+  color: white;
+
+  padding: 14px;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  border-bottom: 2px solid #0d3a2a;
+}
+
+/* ===== EMAIL LIST ITEM ===== */
+.email-item {
+  padding: 14px;
+  border-bottom: 1px solid #e2e2e2;
+
+  cursor: pointer;
+
+  display: flex;
+  flex-direction: column;
+
+  transition: all 0.2s ease;
+}
+
+/* sender name */
+.email-item b {
+  font-size: 14px;
+  color: #124734;
+}
+
+/* subject */
+.email-item span {
+  font-size: 13px;
+  color: #555;
+}
+
+/* hover */
+.email-item:hover {
+  background: #e8f3ef;
+}
+
+/* selected */
+.email-item.active {
+  background: #d6ebe3;
+  border-left: 4px solid #1f6b4f;
+}
+
+.email-item.active b {
+  color: #0d3a2a;
+}
+
+/* ===== RIGHT PANEL (EMAIL VIEW) ===== */
+.email-viewer {
+  width: 65%;
+  padding: 25px;
+
+  text-align: left;
+
+  overflow-y: auto;
+
+  background: #ffffff;
+}
+
+/* default screen */
+.email-viewer h3 {
+  color: #124734;
+  margin-bottom: 8px;
+}
+
+.email-meta {
+  color: #777;
+  font-size: 14px;
+}
+
+/* ===== FULL EMAIL BREAKDOWN ===== */
+.email-full {
+  width: 100%;
+}
+
+/* header section */
+.email-header {
+  background: #f4f6f5;
+
+  padding: 15px;
+
+  border-radius: 8px;
+  border: 1px solid #ddd;
+
+  font-size: 14px;
+}
+
+/* spacing between rows */
+.email-header p {
+  margin: 6px 0;
+}
+
+/* date */
+.email-date {
+  color: #777;
+  font-size: 13px;
+}
+
+/* divider */
+.email-full hr {
+  margin: 18px 0;
+  border: none;
+  border-top: 1px solid #ddd;
+}
+
+/* body text */
+.email-body {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* clean spacing */
+.email-body p {
+  margin: 12px 0;
+}
+
+/* lists */
+.email-body ul {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+/* keep colored letters working */
+.email-body span {
+  color: inherit;
+}
+
+/* ===== INPUTS ===== */
+input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 2px;
+}
+
+/* ===== PHASE 2 FINAL CLEAN ===== */
+
+/* container */
+.phase-container {
+  border-radius: 10px;
+}
+
+/* step boxes */
+.step-box {
+  border-radius: 10px;
+  padding: 20px;
+  background: white;
+}
+
+/* ===== GRID (2 columns, spaced) ===== */
+#options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;   /* ✅ 2 columns */
+  gap: 15px;                        /* ✅ spacing */
+  margin-top: 15px;
+}
+
+/* ===== OPTIONS (SELECT EVENTS) ===== */
+.option {
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+
+  cursor: pointer;
+  text-align: center;
+
+  transition: all 0.25s ease;
+}
+
+/* hover animation */
+.option:hover {
+  background: #e3f1ea;
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
+
+/* selected */
+.selected {
+  background: #cce5dd;
+  border: 2px solid #1f6b4f;
+  transform: scale(1.04);
+}
+
+/* ===== TIMELINE (DRAG ITEMS MATCH OPTIONS) ===== */
+#eventsList {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+#eventsList li {
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+
+  background: white;
+  cursor: grab;
+  text-align: center;
+
+  margin-bottom: 10px;
+
+  transition: all 0.25s ease;
+}
+
+/* hover same as options */
+#eventsList li:hover {
+  background: #e3f1ea;
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
+
+/* dragging effect */
+#eventsList li:active {
+  cursor: grabbing;
+  transform: scale(1.05);
+}
+
+/* ===== BUTTONS (MATCH INDEX + PHASE 1) ===== */
+.step-box button {
+  display: inline-block;
+
+  min-width: 180px;
+  padding: 14px 18px;
+  margin-top: 10px;
+
+  background: linear-gradient(180deg, #1f6b4f, #124734);
+  color: white;
+
+  border: 1px solid #0d3a2a;
+  border-radius: 4px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+.step-box button:hover {
+  background: linear-gradient(180deg, #124734, #0d3a2a);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 10px rgba(0,0,0,0.25);
+}
+
+.step-box button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+/* ===== CHECK ORDER BUTTON (SPECIAL STYLE) ===== */
+.option-btn {
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+
+  background: white;
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+/* hover like options */
+.option-btn:hover {
+  background: #e3f1ea;
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
+
+
+/* ===== PHASE 3 TERMINAL ===== */
+.terminal-body {
+  background: black;
+  font-family: "Courier New", monospace;
+  color: #00cc88;
+}
+
+.terminal-container {
+  width: 80%;
+  margin: 30px auto;
+  border: 2px solid #00cc88;
+  padding: 20px;
+}
+
+.terminal-header {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.terminal-sub {
+  color: #888;
+  margin-bottom: 20px;
+}
+
+/* driver cards */
+.driver-card {
+  border: 1px solid #00cc88;
+  padding: 12px;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+.driver-card:hover {
+  background: #002d20;
+}
+
+.driver-top,
+.driver-bottom {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.label {
+  color: #66ccff;
+}
+
+
+/* ===== AUDIT SUMMARY (TOP BOX) ===== */
+.audit-summary {
+  background: linear-gradient(135deg, #1f6b4f, #124734);
+  color: white;
+
+  padding: 20px;
+  margin-bottom: 25px;
+
+  border-radius: 10px;
+
+  font-weight: 600;
+  font-size: 18px;
+
+  text-align: center;
+
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+/* ===== AUDIT CARDS ===== */
+.section {
+  border-radius: 12px;
+  background: white;
+
+  padding: 22px;
+  margin-bottom: 25px;
+
+  border-left: 6px solid #1f6b4f;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+
+  text-align: left;
+
+  transition: all 0.3s ease;
+}
+
+.section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* headings */
+.section h2 {
+  font-size: 20px;
+  margin-bottom: 12px;
+
+  color: #124734;
+
+  border-bottom: 2px solid #cce5dd;
+  padding-bottom: 6px;
+}
+
+/* ===== STORY HIGHLIGHT ===== */
+.story-highlight {
+  background: #f0f7f4;
+  border-left: 5px solid #1f6b4f;
+
+  padding: 15px;
+  border-radius: 8px;
+
+  margin-top: 10px;
+}
+
+/* ===== LIST STYLE ===== */
+.section ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+.section ul li {
+  padding: 8px 0;
+  padding-left: 28px;
+
+  position: relative;
+}
+
+.section ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #1f6b4f;
+  font-weight: bold;
+}
+
+/* ===== PROFESSIONAL SUCCESS CAROUSEL ===== */
+.success-carousel {
+  width: 100%;
+  height: 55px;
+
+  background: linear-gradient(90deg, #0f5132, #1f6b4f);
+  color: white;
+
+  overflow: hidden;
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-bottom: 3px solid #0d3a2a;
+  box-shadow: inset 0 -2px 5px rgba(0,0,0,0.3);
+}
+
+.success-carousel::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 4px;
+  width: 100%;
+  background: rgba(255,255,255,0.2);
+}
+
+/* slides */
+.success-slide {
+  position: absolute;
+
+  top: 50%;
+  transform: translateY(-50%);
+
+  left: 100%;
+  opacity: 0;
+
+  white-space: nowrap;
+
+  font-weight: 600;
+  font-size: 20px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* animation */
+.success-slide.active {
+  opacity: 1;
+  animation: slideAcrossSuccess 8s linear forwards;
+}
+
+@keyframes slideAcrossSuccess {
+  0% { left: 100%; }
+  100% { left: -100%; }
+}
+
+/* blinking indicator */
+.success-slide.active::before {
+  content: "●";
+  color: #00ff99;
+  margin-right: 10px;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0.3; }
+}
+

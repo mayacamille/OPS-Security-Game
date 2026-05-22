@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>LCS Security Simulation</title>
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<div class="header-pro">
+  <div class="header-left">
+    <img src="OPS Logo.png" class="logo">
+  </div>
+
+  <div class="header-center">
+    <div class="title-main">Ministry of Transportation</div>
+    <div class="title-sub">Client Service Investigation Unit (CSIU)</div>
+  </div>
+
+  <div class="header-right">
+    Security Simulation
+  </div>
+</div>
+
+<div class="alert-carousel">
+  <div class="alert-track">
+
+    <div class="alert-slide">⚠ SECURITY ALERT: Potential breach detected</div>
+    <div class="alert-slide">⏱ Audit begins in less than 1 hour</div>
+    <div class="alert-slide">⚠ Employee system access disabled</div>
+    <div class="alert-slide">IT Investigation in progress</div>
+
+  </div>
+</div>
+
+
+<div class="container">
+
+  <div class="story">
+ <p><b>Wednesday Morning:</b> The LCS system has suddenly locked down. All employees have lost access to files and critical systems.</p>
+
+    <p>A warning message appears across all screens: <b>“Potential security breach detected.”</b></p>
+
+    <p>Senior management is arriving in <b>1 hour</b> for a major audit. If the issue is not resolved, the entire office risks failing inspection.</p>
+
+    <p>IT has identified that the breach originated from a series of <b>security protocol failures</b> by an employee.</p>
+
+    <p><b>Your task:</b> Work as a team to retrace events, identify the mistakes, and stop the breach before time runs out.</p>
+  </div>
+
+  <div class="buttons">
+    <button class="phaseBtn" onclick="goTo('phase1.html')">Breach 1</button>
+
+    <button id="phase2Btn" class="phaseBtn locked" disabled>
+      Breach 2 🔒
+    </button>
+
+    <button id="phase3Btn" class="phaseBtn locked" disabled>
+      Breach 3 🔒
+    </button>
+  </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

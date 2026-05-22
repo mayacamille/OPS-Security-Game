@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Breach 1</title>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="header-pro">
+  <div class="header-left">
+    <img src="OPS Logo.png" class="logo">
+  </div>
+
+  <div class="header-center">
+    <div class="title-main">Ministry of Transportation</div>
+    <div class="title-sub">Client Service Investigation Unit (CSIU)</div>
+  </div>
+
+<div class="header-right">Breach 1</div>
+</div>
+
+<p class="instruction">
+  Select an email to open it and find a hidden code.
+</p>
+
+<!-- EMAIL APP -->
+<div class="email-app">
+  <!-- LEFT -->
+
+<div class="inbox-panel">
+
+  <div class="inbox-header">Inbox</div>
+
+  <div class="inbox-list">
+
+
+    <div class="email-item" onclick="openEmail(1, event)">
+      <b>HR Team</b><br>
+      <span>Updated Benefits Information</span>
+    </div>
+
+    <div class="email-item" onclick="openEmail(2, event)">
+      <b>IT Support</b><br>
+      <span>Maintenance Notice</span>
+    </div>
+
+    <div class="email-item" onclick="openEmail(3, event)">
+      <b>Team Lead</b><br>
+      <span>Weekly Meeting Agenda</span>
+    </div>
+
+    <div class="email-item" onclick="openEmail(4, event)">
+      <b>Corporate Security</b><br>
+      <span>Security Training Reminder</span>
+    </div>
+
+    <div class="email-item" onclick="openEmail(5, event)">
+      <b>Payroll</b><br>
+      <span>Pay Statement Available</span>
+    </div>
+
+    <div class="email-item" onclick="openEmail(6, event)">
+      <b>Ashley Turner</b><br>
+      <span>URGENT: Verify Your Account</span>
+    </div>
+
+    <div class="email-item" onclick="openEmail(7, event)">
+      <b>Facilities</b><br>
+      <span>Building Access Reminder</span>
+    </div>
+
+    <div class="email-item" onclick="openEmail(8, event)">
+  <b>Admin Office</b><br>
+  <span>Workspace Organization Reminder</span>
+</div>
+
+  </div>
+
+  </div>
+
+  <!-- RIGHT -->
+  <div id="viewer" class="email-viewer">
+    <h3>Select an email</h3>
+    <p class="email-meta">No message selected</p>
+    <p>Click an email from the inbox to view its contents.</p>
+  </div>
+
+</div>
+
+<!-- CODE INPUT -->
+<div class="code-box">
+
+  <!-- ✅ NOTE ABOVE -->
+  <p class="code-note">
+    <b>Note:</b> Use ALL CAPS.
+  </p>
+
+  <input type="text" id="password" placeholder="Enter hidden code">
+
+  <br>
+
+  <button onclick="checkPasswordPhase1()">Submit</button>
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

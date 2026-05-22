@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Breach 2</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="header-pro">
+  <div class="header-left">
+    <img src="OPS Logo.png" class="logo">
+  </div>
+
+  <div class="header-center">
+    <div class="title-main">Ministry of Transportation</div>
+    <div class="title-sub">Client Service Investigation Unit (CSIU)</div>
+  </div>
+
+<div class="header-right">Breach 2</div>
+</div>
+
+<div class="phase-container">
+
+  <p class="instruction">
+    Select the 3 events that led to the breach, then arrange them in order.
+  </p>
+
+  <!-- STEP 1 -->
+  <div class="step-box">
+    <h3>📋 Step 1: Select 3 Key Events</h3>
+
+    <div id="options">
+      <div class="option" onclick="toggleSelect(this)">Followed someone into building</div>
+      <div class="option" onclick="toggleSelect(this)">Checked email</div>
+  <div class="option" onclick="toggleSelect(this)">Reported suspicious activity</div>
+  <div class="option" onclick="toggleSelect(this)">Propped open secure door</div>
+        <div class="option" onclick="toggleSelect(this)">Used unlocked laptop</div>
+  <div class="option" onclick="toggleSelect(this)">Shared login credentials</div>
+  <div class="option" onclick="toggleSelect(this)">Completed security training</div>
+        <div class="option" onclick="toggleSelect(this)">Stole access card</div>
+    </div>
+
+    <button onclick="confirmSelection()">Confirm Selection</button>
+  </div>
+
+  <!-- STEP 2 -->
+  <div class="step-box">
+    <h3>📊 Step 2: Arrange Timeline</h3>
+
+    <ul id="eventsList" style="display:none;"></ul>
+
+    <button onclick="checkOrder()" style="display:none;" id="checkBtn">
+      Check Order
+    </button>
+  </div>
+<!-- CODE -->
+<div class="step-box">
+  <h3>🔐 Unlock Code</h3>
+
+  <p id="codeMessage" style="display:none;">
+    I have keys but no lock.<br>
+    I have space but no room.<br>
+    You can enter but you can't go outside.<br>
+    <b>What am I?</b>
+  </p>
+
+  <!-- ✅ NOTE ABOVE -->
+  <p class="code-note">
+    <b>Note:</b> Use ALL CAPS.
+  </p>
+
+  <input type="text" id="password" placeholder="Enter code">
+
+  <button onclick="checkPasswordPhase2()">Submit</button>
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

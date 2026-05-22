@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Breach 3</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="terminal-body">
+
+<div class="terminal-container">
+
+  <div class="terminal-header">
+    LCS HISTORY SCREEN
+  </div>
+
+  <div class="terminal-sub">
+    Viewing Driver Record History Logs
+  </div>
+
+<!-- DRIVER CARD -->
+<div class="driver-card" onclick="selectDriver(false)">
+  <div class="driver-top">
+    <span class="label">NAME:</span> Elena Markwick
+    <span class="label">DOB:</span> 2001-07-21
+    <span class="label">SEX:</span> F
+  </div>
+
+  <div class="driver-bottom">
+    <span class="label">ADDRESS:</span> 123 Main St
+    <span class="label">RIN:</span> 005873611
+    <span class="label">DL:</span> M5376007015721
+  </div>
+</div>
+
+<div class="driver-card" onclick="selectDriver(false)">
+  <div class="driver-top">
+    <span class="label">NAME:</span> Jordan Vale
+    <span class="label">DOB:</span> 1997-11-03
+    <span class="label">SEX:</span> M
+  </div>
+
+  <div class="driver-bottom">
+    <span class="label">ADDRESS:</span> 89 King St
+    <span class="label">RIN:</span> 021563004
+    <span class="label">DL:</span> V940309571103
+  </div>
+</div>
+
+<div class="driver-card" onclick="selectDriver(false)">
+    <div class="driver-top">
+    <span class="label">NAME:</span> Melissa Harding
+    <span class="label">DOB:</span> 1993-04-22
+    <span class="label">SEX:</span> F
+  </div>
+
+  <div class="driver-bottom">
+    <span class="label">ADDRESS:</span> 67 Willow Cres
+    <span class="label">RIN:</span> 339901782
+    <span class="label">DL:</span> H427189304422
+  </div>
+</div>
+
+<div class="driver-card" onclick="selectDriver(false)">
+  <div class="driver-top">
+    <span class="label">NAME:</span> Priya Kensington
+    <span class="label">DOB:</span> 1975-11-25
+    <span class="label">SEX:</span> F
+  </div>
+
+  <div class="driver-bottom">
+    <span class="label">ADDRESS:</span> 12 Bay St
+    <span class="label">RIN:</span> 4455667781
+    <span class="label">DL:</span> K27184000026204
+  </div>
+</div>
+
+<div class="driver-card" onclick="selectDriver(false)">
+  <div class="driver-top">
+    <span class="label">NAME:</span> Sofia Whitmore
+    <span class="label">DOB:</span> 1989-02-10
+    <span class="label">SEX:</span> F
+  </div>
+
+  <div class="driver-bottom">
+    <span class="label">ADDRESS:</span> 778 Queen St
+    <span class="label">RIN:</span> 2244668809
+    <span class="label">DL:</span> W65830300895101
+  </div>
+</div>
+
+<!-- ✅ FIXED (properly closed) -->
+<div class="driver-card" onclick="selectDriver(false)">
+  <div class="driver-top">
+    <span class="label">NAME:</span> Marcus Ellery
+    <span class="label">DOB:</span> 1999-03-17
+    <span class="label">SEX:</span> M
+  </div>
+
+  <div class="driver-bottom">
+    <span class="label">ADDRESS:</span> 98 King St
+    <span class="label">RIN:</span> 065322451
+    <span class="label">DL:</span> E18240513990317
+  </div>
+</div>
+
+<div class="driver-card" onclick="selectDriver(true)">
+  <div class="driver-top">
+    <span class="label">NAME:</span> Ashley Turner
+    <span class="label">DOB:</span> 1992-06-18
+    <span class="label">SEX:</span> F
+  </div>
+
+  <div class="driver-bottom">
+    <span class="label">ADDRESS:</span> 456 Elm Ave
+    <span class="label">RIN:</span> 5567221090
+    <span class="label">DL:</span> A992117109556
+  </div>
+</div>
+
+<div class="driver-card" onclick="selectDriver(false)">
+  <div class="driver-top">
+    <span class="label">NAME:</span> Chloe Ramirez
+    <span class="label">DOB:</span> 1996-08-30
+    <span class="label">SEX:</span> F
+  </div>
+
+  <div class="driver-bottom">
+    <span class="label">ADDRESS:</span> 321 Cedar Ave
+    <span class="label">RIN:</span> 889774512
+    <span class="label">DL:</span> R963008309652
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+<script>
+window.onload = function() {
+  alert(
+    "Will be reviewing a list of LCS searches from Employee A’s activity log.\n\n" +
+    "Identify which search helped trigger the security breach."
+  );
+};
+</script>
+
+</body>
+</html>
